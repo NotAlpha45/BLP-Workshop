@@ -1,0 +1,11 @@
+/venv
+/results
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints
+*.sqlite3
+.env
+.env.*
+*.tsv
+/cyberbullying_gemma_270
